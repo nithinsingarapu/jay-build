@@ -1,0 +1,42 @@
+{
+  "product_name": "Minimalist SPF 60 Sunscreen",
+  "brand": "Unknown",
+  "category": "Unknown",
+  "subcategory": "-",
+  "price_range": "-",
+  "overall_score": 5.0,
+  "sentiment": "mixed",
+  "verdict": "Analysis could not be completed. Please try again or check your input.",
+  "dermatologist_recommended": false,
+  "suitable_skin_types": [
+    "All Skin Types"
+  ],
+  "key_ingredients": [],
+  "star_ingredients": [],
+  "metrics": {
+    "ingredient_quality": 5.0,
+    "efficacy": 5.0,
+    "skin_compatibility": 5.0,
+    "texture_scent": 5.0,
+    "packaging": 5.0,
+    "value_for_money": 5.0
+  },
+  "pros": [
+    "-",
+    "-",
+    "-"
+  ],
+  "cons": [
+    "-",
+    "-"
+  ],
+  "social_score": 50,
+  "review_count": "-",
+  "sources": [
+    {
+      "title": "-",
+      "url": "https://example.com",
+      "snippet": "-"
+    }
+  ]
+}

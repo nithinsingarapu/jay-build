@@ -1,0 +1,744 @@
+Fallback: No GEMINI_API_KEY. Set GEMINI_API_KEY in .env (see .env.example)
+
+Fallback: Exception from Gemini. 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+
+Fallback: Exception from Gemini. 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+
+Fallback: Exception from Gemini. 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+
+ValidationError: 1 validation error for ProductReport
+  Input should be a valid dictionary or instance of ProductReport [type=model_type, input_value=[{'$defs': {'BeautyMetric...es', 'type': 'array'}}}], input_type=list]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+Raw response:
+[
+{
+  "$defs": {
+      "BeautyMetrics": {
+         "description": "Sub-scores for product dimensions (0.0\u201310.0).",
+         "properties": {
+            "ingredient_quality": {
+               "title": "Ingredient Quality",
+               "type": "number"
+            },
+            "efficacy": {
+               "title": "Efficacy",
+               "type": "number"
+            },
+            "skin_compatibility": {
+               "title": "Skin Compatibility",
+               "type": "number"
+            },
+            "texture_scent": {
+               "title": "Texture Scent",
+               "type": "number"
+            },
+            "packaging": {
+               "title": "Packaging",
+               "type": "number"
+            },
+            "value_for_money": {
+               "title": "Value For Money",
+               "type": "number"
+            }
+         },
+         "required": [
+            "ingredient_quality",
+            "efficacy",
+            "skin_compatibility",
+            "texture_scent",
+            "packaging",
+            "value_for_money"
+         ],
+         "title": "BeautyMetrics",
+         "type": "object"
+      },
+      "ReviewSource": {
+         "description": "A single review source (title, URL, snippet).",
+         "properties": {
+            "title": {
+               "title": "Title",
+               "type": "string"
+            },
+            "url": {
+               "title": "Url",
+               "type": "string"
+            },
+            "snippet": {
+               "title": "Snippet",
+               "type": "string"
+            }
+         },
+         "required": [
+            "title",
+            "url",
+            "snippet"
+         ],
+         "title": "ReviewSource",
+         "type": "object"
+      }
+   },
+   "description": "Full structured report for a beauty product.",
+   "properties": {
+      "product_name": {
+         "title": "Product Name",
+         "type": "string"
+      },
+      "brand": {
+         "title": "Brand",
+         "type": "string"
+      },
+      "category": {
+         "enum": [
+            "Skincare",
+            "Haircare",
+            "Bodycare",
+            "Unknown"
+         ],
+         "title": "Category",
+         "type": "string"
+      },
+      "subcategory": {
+         "title": "Subcategory",
+         "type": "string"
+      },
+      "price_range": {
+         "title": "Price Range",
+         "type": "string"
+      },
+      "overall_score": {
+         "title": "Overall Score",
+         "type": "number"
+      },
+      "sentiment": {
+         "enum": [
+            "positive",
+            "mixed",
+            "negative"
+         ],
+         "title": "Sentiment",
+         "type": "string"
+      },
+      "verdict": {
+         "title": "Verdict",
+         "type": "string"
+      },
+      "dermatologist_recommended": {
+         "title": "Dermatologist Recommended",
+         "type": "boolean"
+      },
+      "suitable_skin_types": {
+         "items": {
+            "type": "string"
+         },
+         "title": "Suitable Skin Types",
+         "type": "array"
+      },
+      "key_ingredients": {
+         "items": {
+            "type": "string"
+         },
+         "title": "Key Ingredients",
+         "type": "array"
+      },
+      "star_ingredients": {
+         "items": {
+            "type": "string"
+         },
+         "title": "Star Ingredients",
+         "type": "array"
+      },
+      "metrics": {
+         "$ref": "#/$defs/BeautyMetrics"
+      },
+      "pros": {
+         "items": {
+            "type": "string"
+         },
+         "title": "Pros",
+         "type": "array"
+      },
+      "cons": {
+         "items": {
+            "type": "string"
+         },
+         "title": "Cons",
+         "type": "array"
+      },
+      "social_score": {
+         "title": "Social Score",
+         "type": "integer"
+      },
+      "review_count": {
+         "title": "Review Count",
+         "type": "string"
+      },
+      "sources": {
+         "items": {
+            "$ref": "#/$defs/ReviewSource"
+         },
+         "title": "Sources",
+         "type": "array"
+      }
+   },
+   "required": [
+      "product_name",
+      "brand",
+      "category",
+      "subcategory",
+      "price_range",
+      "overall_score",
+      "sentiment",
+      "verdict",
+      "dermatologist_recommended",
+      "suitable_skin_types",
+      "key_ingredients",
+      "star_ingredients",
+      "metrics",
+      "pros",
+      "cons",
+      "social_score",
+      "review_count",
+      "sources"
+   ],
+   "title": "ProductReport",
+   "type": "object"
+},
+{
+   "$defs": {
+      "BeautyMetrics": {
+         "description": "Sub-scores for product dimensions (0.0\u201310.0).",
+         "properties": {
+            "ingredient_quality": {
+               "title": "Ingredient Quality",
+               "type": "number"
+            },
+            "efficacy": {
+               "title": "Efficacy",
+               "type": "number"
+            },
+            "skin_compatibility": {
+               "title": "Skin Compatibility",
+               "type": "number"
+            },
+            "texture_scent": {
+               "title": "Texture Scent",
+               "type": "number"
+            },
+            "packaging": {
+               "title": "Packaging",
+               "type": "number"
+            },
+            "value_for_money": {
+               "title": "Value For Money",
+               "type": "number"
+            }
+         },
+         "required": [
+            "ingredient_quality",
+            "efficacy",
+            "skin_compatibility",
+            "texture_scent",
+            "packaging",
+            "value_for_money"
+         ],
+         "title": "BeautyMetrics",
+         "type": "object"
+      },
+      "ReviewSource": {
+         "description": "A single review source (title, URL, snippet).",
+         "properties": {
+            "title": {
+               "title": "Title",
+               "type": "string"
+            },
+            "url": {
+               "title": "Url",
+               "type": "string"
+            },
+            "snippet": {
+               "title": "Snippet",
+               "type": "string"
+            }
+         },
+         "required": [
+            "title",
+            "url",
+            "snippet"
+         ],
+         "title": "ReviewSource",
+         "type": "object"
+      }
+   },
+   "description": "Full structured report for a beauty product.",
+   "properties": {
+      "product_name": {
+         "title": "Product Name",
+         "type": "string"
+      },
+      "brand": {
+         "title": "Brand",
+         "type": "string"
+      },
+      "category": {
+         "enum": [
+            "Skincare",
+            "Haircare",
+            "Bodycare",
+            "Unknown"
+         ],
+         "title": "Category",
+         "type": "string"
+      },
+      "subcategory": {
+         "title": "Subcategory",
+         "type": "string"
+      },
+      "price_range": {
+         "title": "Price Range",
+         "type": "string"
+      },
+      "overall_score": {
+         "title": "Overall Score",
+         "type": "number"
+      },
+      "sentiment": {
+         "enum": [
+            "positive",
+            "mixed",
+            "negative"
+         ],
+         "title": "Sentiment",
+         "type": "string"
+      },
+      "verdict": {
+         "title": "Verdict",
+         "type": "string"
+      },
+      "dermatologist_recommended": {
+         "title": "Dermatologist Recommended",
+         "type": "boolean"
+      },
+      "suitable_skin_types": {
+         "items": {
+            "type": "string"
+         },
+         "title": "Suitable Skin Types",
+         "type": "array"
+      },
+      "key_ingredients": {
+         "items": {
+            "type": "string"
+         },
+         "title": "Key Ingredients",
+         "type": "array"
+      },
+      "star_ingredients": {
+         "items": {
+            "type": "string"
+         },
+         "title": "Star Ingredients",
+         "type": "array"
+      },
+      "metrics": {
+         "$ref": "#/$defs/BeautyMetrics"
+      },
+      "pros": {
+         "items": {
+            "type": "string"
+         },
+         "title": "Pros",
+         "type": "array"
+      },
+      "cons": {
+         "items": {
+            "type": "string"
+         },
+         "title": "Cons",
+         "type": "array"
+      },
+      "social_score": {
+         "title": "Social Score",
+         "type": "integer"
+      },
+      "review_count": {
+         "title": "Review Count",
+         "type": "string"
+      },
+      "sources": {
+         "items": {
+            "$ref": "#/$defs/ReviewSource"
+         },
+         "title": "Sources",
+         "type": "array"
+      }
+   }}
+]
+
+ValidationError: 1 validation error for ProductReport
+  Input should be a valid dictionary or instance of ProductReport [type=model_type, input_value=[{'$defs': {'BeautyMetric...es', 'type': 'array'}}}], input_type=list]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+Raw response:
+[
+{
+  "$defs": {
+      "BeautyMetrics": {
+         "description": "Sub-scores for product dimensions (0.0\u201310.0).",
+         "properties": {
+            "ingredient_quality": {
+               "title": "Ingredient Quality",
+               "type": "number"
+            },
+            "efficacy": {
+               "title": "Efficacy",
+               "type": "number"
+            },
+            "skin_compatibility": {
+               "title": "Skin Compatibility",
+               "type": "number"
+            },
+            "texture_scent": {
+               "title": "Texture Scent",
+               "type": "number"
+            },
+            "packaging": {
+               "title": "Packaging",
+               "type": "number"
+            },
+            "value_for_money": {
+               "title": "Value For Money",
+               "type": "number"
+            }
+         },
+         "required": [
+            "ingredient_quality",
+            "efficacy",
+            "skin_compatibility",
+            "texture_scent",
+            "packaging",
+            "value_for_money"
+         ],
+         "title": "BeautyMetrics",
+         "type": "object"
+      },
+      "ReviewSource": {
+         "description": "A single review source (title, URL, snippet).",
+         "properties": {
+            "title": {
+               "title": "Title",
+               "type": "string"
+            },
+            "url": {
+               "title": "Url",
+               "type": "string"
+            },
+            "snippet": {
+               "title": "Snippet",
+               "type": "string"
+            }
+         },
+         "required": [
+            "title",
+            "url",
+            "snippet"
+         ],
+         "title": "ReviewSource",
+         "type": "object"
+      }
+   },
+   "description": "Full structured report for a beauty product.",
+   "properties": {
+      "product_name": {
+         "title": "Product Name",
+         "type": "string"
+      },
+      "brand": {
+         "title": "Brand",
+         "type": "string"
+      },
+      "category": {
+         "enum": [
+            "Skincare",
+            "Haircare",
+            "Bodycare",
+            "Unknown"
+         ],
+         "title": "Category",
+         "type": "string"
+      },
+      "subcategory": {
+         "title": "Subcategory",
+         "type": "string"
+      },
+      "price_range": {
+         "title": "Price Range",
+         "type": "string"
+      },
+      "overall_score": {
+         "title": "Overall Score",
+         "type": "number"
+      },
+      "sentiment": {
+         "enum": [
+            "positive",
+            "mixed",
+            "negative"
+         ],
+         "title": "Sentiment",
+         "type": "string"
+      },
+      "verdict": {
+         "title": "Verdict",
+         "type": "string"
+      },
+      "dermatologist_recommended": {
+         "title": "Dermatologist Recommended",
+         "type": "boolean"
+      },
+      "suitable_skin_types": {
+         "items": {
+            "type": "string"
+         },
+         "title": "Suitable Skin Types",
+         "type": "array"
+      },
+      "key_ingredients": {
+         "items": {
+            "type": "string"
+         },
+         "title": "Key Ingredients",
+         "type": "array"
+      },
+      "star_ingredients": {
+         "items": {
+            "type": "string"
+         },
+         "title": "Star Ingredients",
+         "type": "array"
+      },
+      "metrics": {
+         "$ref": "#/$defs/BeautyMetrics"
+      },
+      "pros": {
+         "items": {
+            "type": "string"
+         },
+         "title": "Pros",
+         "type": "array"
+      },
+      "cons": {
+         "items": {
+            "type": "string"
+         },
+         "title": "Cons",
+         "type": "array"
+      },
+      "social_score": {
+         "title": "Social Score",
+         "type": "integer"
+      },
+      "review_count": {
+         "title": "Review Count",
+         "type": "string"
+      },
+      "sources": {
+         "items": {
+            "$ref": "#/$defs/ReviewSource"
+         },
+         "title": "Sources",
+         "type": "array"
+      }
+   },
+   "required": [
+      "product_name",
+      "brand",
+      "category",
+      "subcategory",
+      "price_range",
+      "overall_score",
+      "sentiment",
+      "verdict",
+      "dermatologist_recommended",
+      "suitable_skin_types",
+      "key_ingredients",
+      "star_ingredients",
+      "metrics",
+      "pros",
+      "cons",
+      "social_score",
+      "review_count",
+      "sources"
+   ],
+   "title": "ProductReport",
+   "type": "object"
+},
+{
+   "$defs": {
+      "BeautyMetrics": {
+         "description": "Sub-scores for product dimensions (0.0\u201310.0).",
+         "properties": {
+            "ingredient_quality": {
+               "title": "Ingredient Quality",
+               "type": "number"
+            },
+            "efficacy": {
+               "title": "Efficacy",
+               "type": "number"
+            },
+            "skin_compatibility": {
+               "title": "Skin Compatibility",
+               "type": "number"
+            },
+            "texture_scent": {
+               "title": "Texture Scent",
+               "type": "number"
+            },
+            "packaging": {
+               "title": "Packaging",
+               "type": "number"
+            },
+            "value_for_money": {
+               "title": "Value For Money",
+               "type": "number"
+            }
+         },
+         "required": [
+            "ingredient_quality",
+            "efficacy",
+            "skin_compatibility",
+            "texture_scent",
+            "packaging",
+            "value_for_money"
+         ],
+         "title": "BeautyMetrics",
+         "type": "object"
+      },
+      "ReviewSource": {
+         "description": "A single review source (title, URL, snippet).",
+         "properties": {
+            "title": {
+               "title": "Title",
+               "type": "string"
+            },
+            "url": {
+               "title": "Url",
+               "type": "string"
+            },
+            "snippet": {
+               "title": "Snippet",
+               "type": "string"
+            }
+         },
+         "required": [
+            "title",
+            "url",
+            "snippet"
+         ],
+         "title": "ReviewSource",
+         "type": "object"
+      }
+   },
+   "description": "Full structured report for a beauty product.",
+   "properties": {
+      "product_name": {
+         "title": "Product Name",
+         "type": "string"
+      },
+      "brand": {
+         "title": "Brand",
+         "type": "string"
+      },
+      "category": {
+         "enum": [
+            "Skincare",
+            "Haircare",
+            "Bodycare",
+            "Unknown"
+         ],
+         "title": "Category",
+         "type": "string"
+      },
+      "subcategory": {
+         "title": "Subcategory",
+         "type": "string"
+      },
+      "price_range": {
+         "title": "Price Range",
+         "type": "string"
+      },
+      "overall_score": {
+         "title": "Overall Score",
+         "type": "number"
+      },
+      "sentiment": {
+         "enum": [
+            "positive",
+            "mixed",
+            "negative"
+         ],
+         "title": "Sentiment",
+         "type": "string"
+      },
+      "verdict": {
+         "title": "Verdict",
+         "type": "string"
+      },
+      "dermatologist_recommended": {
+         "title": "Dermatologist Recommended",
+         "type": "boolean"
+      },
+      "suitable_skin_types": {
+         "items": {
+            "type": "string"
+         },
+         "title": "Suitable Skin Types",
+         "type": "array"
+      },
+      "key_ingredients": {
+         "items": {
+            "type": "string"
+         },
+         "title": "Key Ingredients",
+         "type": "array"
+      },
+      "star_ingredients": {
+         "items": {
+            "type": "string"
+         },
+         "title": "Star Ingredients",
+         "type": "array"
+      },
+      "metrics": {
+         "$ref": "#/$defs/BeautyMetrics"
+      },
+      "pros": {
+         "items": {
+            "type": "string"
+         },
+         "title": "Pros",
+         "type": "array"
+      },
+      "cons": {
+         "items": {
+            "type": "string"
+         },
+         "title": "Cons",
+         "type": "array"
+      },
+      "social_score": {
+         "title": "Social Score",
+         "type": "integer"
+      },
+      "review_count": {
+         "title": "Review Count",
+         "type": "string"
+      },
+      "sources": {
+         "items": {
+            "$ref": "#/$defs/ReviewSource"
+         },
+         "title": "Sources",
+         "type": "array"
+      }
+   }}
+]
+
